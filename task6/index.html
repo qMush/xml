@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <title>Запрос картинок</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+    }
+    label {
+      display: block;
+      margin-top: 10px;
+    }
+    input {
+      padding: 5px;
+      width: 50px;
+      margin-left: 10px;
+    }
+    button {
+      margin-top: 15px;
+      padding: 5px 10px;
+    }
+    #error {
+      margin-top: 15px;
+      color: red;
+      font-weight: bold;
+    }
+    #images {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+    #images img {
+      max-width: 150px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.2);
+    }
+  </style>
+</head>
+<body>
+  <h1>Запрос картинок</h1>
+
+  <label for="pageInput">Номер страницы:
+    <input type="number" id="pageInput" min="1" max="10" />
+  </label>
+
+  <label for="limitInput">Лимит:
+    <input type="number" id="limitInput" min="1" max="10" />
+  </label>
+
+  <button id="fetchBtn">Запрос</button>
+
+  <div id="error"></div>
+
+  <div id="images"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
